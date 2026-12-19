@@ -365,9 +365,11 @@ nav .btn{margin-inline-start:8px;color:#fff}
 
 <!-- ============ ADVISORY BOARD ============ -->
 <style>
-.board{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));margin-top:26px}
-.board>div{background:var(--card);border:1px solid var(--line);padding:20px 22px;display:flex;flex-direction:column;gap:6px}
-.board b{font-size:19px;font-weight:600;line-height:1.35}
+.board{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:30px}
+.board>div{flex:0 1 240px;background:var(--card);border:1px solid var(--line);padding:28px 20px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.board .ph{width:108px;height:108px;border-radius:50%;background:var(--bur);color:#FFFCF5;display:grid;place-items:center;font:600 30px/1 var(--en);letter-spacing:.02em;margin-bottom:12px;box-shadow:0 0 0 4px var(--card),0 0 0 6px var(--bur);overflow:hidden}
+.board .ph img{width:100%;height:100%;object-fit:cover}
+.board b{font-size:18px;font-weight:600;line-height:1.35}
 .board .r{color:var(--mute);font-size:15px;line-height:1.5}
 </style>
 <section id="board" class="band soft"><div class="wrap">
@@ -375,13 +377,13 @@ nav .btn{margin-inline-start:8px;color:#fff}
   <p class="lead a">يوجّه عمل Actsure مجلس استشاري من أهل التعليم العالي والقانون والسياسات العامة.</p>
   <p class="lead e">Actsure is guided by an advisory board drawn from higher education, law and public policy.</p>
   <div class="board">
-    <div><b><span class="a">دعاء جمال كريم</span><span class="e">Duaa Jamal Karim</span></b><span class="r a">المؤسِّسة. محامية وباحثة دكتوراه في جامعة كامبريدج</span><span class="r e">Founder. Lawyer and doctoral researcher, University of Cambridge</span></div>
-    <div><b><span class="a">جمال كريم بدري</span><span class="e">Jamal Karim Badree</span></b><span class="r a">المؤسِّس. محامٍ متخصص في القانون التجاري الدولي</span><span class="r e">Founder. International commercial lawyer</span></div>
-    <div><b><span class="a">البروفيسورة أليسون سكوت باومان</span><span class="e">Professor Alison Scott-Baumann</span></b><span class="r a">أستاذة المجتمع والمعتقد، كلية القانون، جامعة SOAS في لندن</span><span class="r e">Professor of Society and Belief, Law Department, SOAS University of London</span></div>
-    <div><b><span class="a">البروفيسور سايمون غولدهيل</span><span class="e">Professor Simon Goldhill</span></b><span class="r a">أستاذ اللغة اليونانية في جامعة كامبريدج، وزميل كلية كينغز</span><span class="r e">Professor of Greek, University of Cambridge, and Fellow of King's College</span></div>
-    <div><b><span class="a">البروفيسور آدم حبيب</span><span class="e">Professor Adam Habib</span></b><span class="r a">رئيس جامعة SOAS في لندن، وأستاذ العلوم السياسية</span><span class="r e">Vice Chancellor of SOAS University of London and Professor of Political Science</span></div>
-    <div><b><span class="a">البروفيسورة جو آن ديلابو</span><span class="e">Professor Jo-Anne Dillabough</span></b><span class="r a">أستاذة علم اجتماع التربية، جامعة كامبريدج</span><span class="r e">Professor in the Sociology of Education, University of Cambridge</span></div>
-    <div><b><span class="a">غاري ماكيون</span><span class="e">Gary McKeone</span></b><span class="r a">مدير سانت جورجز هاوس في قلعة وندسور</span><span class="r e">Warden of St George's House, Windsor Castle</span></div>
+    <div><span class="ph" aria-hidden="true">DK</span><b><span class="a">دعاء جمال كريم</span><span class="e">Duaa Jamal Karim</span></b><span class="r a">المؤسِّسة. محامية وباحثة دكتوراه في جامعة كامبريدج</span><span class="r e">Founder. Lawyer and doctoral researcher, University of Cambridge</span></div>
+    <div><span class="ph" aria-hidden="true">JB</span><b><span class="a">جمال كريم بدري</span><span class="e">Jamal Karim Badree</span></b><span class="r a">المؤسِّس. محامٍ متخصص في القانون التجاري الدولي</span><span class="r e">Founder. International commercial lawyer</span></div>
+    <div><span class="ph" aria-hidden="true">AS</span><b><span class="a">البروفيسورة أليسون سكوت باومان</span><span class="e">Professor Alison Scott-Baumann</span></b><span class="r a">أستاذة المجتمع والمعتقد، كلية القانون، جامعة SOAS في لندن</span><span class="r e">Professor of Society and Belief, Law Department, SOAS University of London</span></div>
+    <div><span class="ph" aria-hidden="true">SG</span><b><span class="a">البروفيسور سايمون غولدهيل</span><span class="e">Professor Simon Goldhill</span></b><span class="r a">أستاذ اللغة اليونانية في جامعة كامبريدج، وزميل كلية كينغز</span><span class="r e">Professor of Greek, University of Cambridge, and Fellow of King's College</span></div>
+    <div><span class="ph" aria-hidden="true">AH</span><b><span class="a">البروفيسور آدم حبيب</span><span class="e">Professor Adam Habib</span></b><span class="r a">رئيس جامعة SOAS في لندن، وأستاذ العلوم السياسية</span><span class="r e">Vice Chancellor of SOAS University of London and Professor of Political Science</span></div>
+    <div><span class="ph" aria-hidden="true">JD</span><b><span class="a">البروفيسورة جو آن ديلابو</span><span class="e">Professor Jo-Anne Dillabough</span></b><span class="r a">أستاذة علم اجتماع التربية، جامعة كامبريدج</span><span class="r e">Professor in the Sociology of Education, University of Cambridge</span></div>
+    <div><span class="ph" aria-hidden="true">GM</span><b><span class="a">غاري ماكيون</span><span class="e">Gary McKeone</span></b><span class="r a">مدير سانت جورجز هاوس في قلعة وندسور</span><span class="r e">Warden of St George's House, Windsor Castle</span></div>
   </div>
 </div></section>
 
