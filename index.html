@@ -366,11 +366,12 @@ nav .btn{margin-inline-start:8px;color:#fff}
 <!-- ============ ADVISORY BOARD ============ -->
 <style>
 .board{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:30px}
-.board>div{flex:0 1 240px;background:var(--card);border:1px solid var(--line);padding:28px 20px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.board>div{flex:0 0 calc((100% - 60px) / 4);min-width:200px;background:var(--card);border:1px solid var(--line);padding:28px 20px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
 .board .ph{width:108px;height:108px;border-radius:50%;background:var(--bur);color:#FFFCF5;display:grid;place-items:center;font:600 30px/1 var(--en);letter-spacing:.02em;margin-bottom:12px;box-shadow:0 0 0 4px var(--card),0 0 0 6px var(--bur);overflow:hidden}
 .board .ph img{width:100%;height:100%;object-fit:cover}
 .board b{font-size:18px;font-weight:600;line-height:1.35}
 .board .r{color:var(--mute);font-size:15px;line-height:1.5}
+@media(max-width:480px){.board>div{flex-basis:100%}}
 </style>
 <section id="board" class="band soft"><div class="wrap">
   <h2><span class="a">المجلس الاستشاري</span><span class="e">Advisory board</span></h2>
